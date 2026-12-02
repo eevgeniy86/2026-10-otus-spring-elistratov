@@ -38,7 +38,7 @@ public class CsvQuestionDao implements QuestionDao {
         } catch (NullPointerException npe) {
             throw new QuestionReadException("Unable to read questions list from source", npe);
         } catch (Exception e) {
-            throw new QuestionReadException(e.getMessage());
+            throw new QuestionReadException("Unable to handle data from source", e);
         }
         return questions;
     }
