@@ -9,7 +9,7 @@ import java.util.Locale;
 import java.util.Map;
 
 @Setter
-@ConfigurationProperties(prefix="test")
+@ConfigurationProperties(prefix = "test")
 @Component
 public class AppProperties implements TestConfig, TestFileNameProvider, LocaleConfig {
 
