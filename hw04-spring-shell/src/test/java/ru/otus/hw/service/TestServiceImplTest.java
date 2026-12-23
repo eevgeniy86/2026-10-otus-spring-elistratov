@@ -45,10 +45,7 @@ public class TestServiceImplTest {
 
     @Test
     public void testBeanExistence() {
-        try (AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(Application.class)) {
-            var testServiceImpl = context.getBean(TestServiceImpl.class);
-            assertNotNull(testServiceImpl);
-        }
+            assertNotNull(testService);
     }
 
     @Test
